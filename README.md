@@ -1,7 +1,7 @@
 # Info JTMK — pelan laman web
 
-- Nama: NISHANT SINGH
-- No. pendaftaran: 10DIT26F1108
+- Nama : MUHAMMAD EIRFAN REIFQY BIN JUNAIDY 
+- No. pendaftaran: 10DIT26F1027
 - Tema: Info JTMK (Jabatan Teknologi Maklumat & Komunikasi, Politeknik Balik Pulau)
 
 ## Halaman
